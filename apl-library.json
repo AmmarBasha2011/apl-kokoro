@@ -1,20 +1,20 @@
 {
-  "name": "kokoro",
-  "package": "kokoro",
-  "version": "1.0.0",
-  "title": "مكتبة kokoro — مكتبة kokoro للغة APL للغة APL",
-  "description": "مكتبة kokoro للغة APL. كلمات عربية للغة APL تلف حزمة kokoro.",
-  "entry": "kokoro_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kokoro"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kokoro"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kokoro"
+ "name": "kokoro",
+ "package": "kokoro",
+ "version": "1.0.0",
+ "title": "مكتبة kokoro للغة APL",
+ "description": "مكتبة kokoro للغة APL. كلمات عربية للغة APL تلف حزمة kokoro.",
+ "entry": "kokoro_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kokoro"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kokoro"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kokoro"
 }
